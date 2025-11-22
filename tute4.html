@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Phone Recommendation</title>
+    <style>
+        /* General form styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        /* Float layout for form fields */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            width: 30%;
+            float: left;
+            text-align: right;
+            padding-right: 10px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea,
+        .form-group range {
+            width: 60%;
+            padding: 8px;
+            margin: 4px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-group input[type="radio"],
+        .form-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        /* Clear the float */
+        .form-group:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Fieldset styling */
+        fieldset {
+            border: 2px solid #6fa3ef;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #6fa3ef;
+        }
+
+        /* Button styling */
+        .form-buttons {
+            text-align: center;
+        }
+
+        .form-buttons input {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            margin: 5px;
+        }
+
+        .form-buttons input[type="reset"] {
+            background-color: #f44336;
+        }
+
+        .form-buttons input[type="submit"] {
+            background-color: #4CAF50;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .form-group label {
+                width: 100%;
+                text-align: left;
+            }
+
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                width: 100%;
+            }
+
+            .form-buttons input {
+                width: 100%;
+                padding: 12px 20px;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Intelligent Mobile Phone Recommendation</h1>
+
+    <div class="form-container">
+        <form action="/submit_form" method="POST">
+            <!-- Personal Information Section -->
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="number" id="phone" name="phone" placeholder="Enter your phone number">
+                </div>
+            </fieldset>
+
+            <!-- Preferences Section -->
+            <fieldset>
+                <legend>Preferences</legend>
+                
+                <div class="form-group">
+                    <label for="usage">How do you primarily use your phone?</label>
+                    <select id="usage" name="usage">
+                        <option value="gaming">Gaming</option>
+                        <option value="work">Work</option>
+                        <option value="social">Social Media</option>
+                        <option value="media">Media Consumption</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Preferred Budget (in USD):</label>
+                    <input type="number" id="budget" name="budget" min="100" max="2000" placeholder="Enter your budget range">
+                </div>
+
+                <div class="form-group">
+                    <label>Do you prefer a large screen?</label>
+                    <input type="radio" id="largeScreenYes" name="largeScreen" value="yes">
+                    <label for="largeScreenYes">Yes</label>
+                    <input type="radio" id="largeScreenNo" name="largeScreen" value="no">
+                    <label for="largeScreenNo">No</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="battery">Preferred Battery Life (in hours):</label>
+                    <input type="range" id="battery" name="battery" min="5" max="48" value="20">
+                </div>
+
+                <div class="form-group">
+                    <label for="recommendation">Would you like to receive a recommendation to your email?</label>
+                    <input type="checkbox" id="recommendation" name="recommendation" value="yes" checked>
+                </div>
+            </fieldset>
+
+            <!-- Additional Information Section -->
+            <fieldset>
+                <legend>Additional Information</legend>
+                
+                <div class="form-group">
+                    <label for="comments">Any additional comments?</label>
+                    <textarea id="comments" name="comments" rows="4" placeholder="Enter your comments here"></textarea>
+                </div>
+            </fieldset>
+
+            <!-- Submit and Reset Buttons -->
+            <div class="form-buttons">
+                <input type="reset" value="Reset Form">
+                <input type="submit" value="Submit Recommendation">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

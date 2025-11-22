@@ -1,0 +1,187 @@
+h1{
+    font-family: lucida calligraphy;
+    color: #000302;
+    font-size: xx-large;
+    font-style: italic;
+    text-shadow:2px 2px 2px black;
+    text-decoration: double;
+}
+
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: rgb(248, 245, 245);
+    font-style: italic;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: rgb(0, 10, 4); /* Change text color on hover */
+    background-color: rgb(84, 141, 101); /* Change background color on hover */
+    border-radius: 5px; /* Optionally add rounded corners */
+    text-decoration: underline; /* Optionally underline the text */
+}
+
+nav ul li a.active {
+    color: rgb(255, 255, 255); /* White text color */
+    background-color: rgb(51, 100, 71); /* Dark green background */
+    border-radius: 5px;
+} 
+
+.breadcrumb {
+    margin: 0px;
+    background-color: #63c58c;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.breadcrumb a {
+    color: #011105;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(118, 201, 129);
+    color: rgb(1, 17, 8);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* background-color: black; */
+    text-align: center;
+    /* margin: 0;
+    padding: 0; */
+    background-image: url('background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}    
+
+section h2 {
+    color: #67a067;
+    background-color: #032b15; /* Change this color to whatever you want */
+    font-size: 24px; /* Adjust size if needed */
+    font-weight: bold;
+    font-family: lucida calligraphy;
+    text-transform: uppercase; /* Optional: makes text uppercase */
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a3dba3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Category Section Styling */
+.category {
+    margin: 20px 0;
+    padding: 20px;
+    background: rgb(165, 202, 158);
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgb(109, 211, 109);
+    
+}
+
+.category h2 {
+    text-align: center;
+    color: #7dc78d;
+    font-size: 24px;
+    margin-bottom: 10px;
+    border: 2px solid rgb(183, 253, 155);
+}
+
+/* Product Grid Styling */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+
+.productDiv {
+    background: rgb(207, 243, 185);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.productDiv:hover {
+    transform: scale(1.05);
+}
+
+/* Product Image */
+.productimg {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Product Name */
+.productname {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #021b0b;
+}
+
+/* Product Description */
+.productdescription {
+    font-size: 14px;
+    color: #1f5a32;
+    margin-top: 5px;
+    min-height: 40px;
+}
+
+/* Product Price */
+.productprice {
+    font-size: 16px;
+    font-weight: bold;
+    color: #011d10;
+    margin-top: 10px;
+}
+
+/* Add to Cart Button */
+.productaddtocart {
+    background: #094e26;
+    color: white;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+    display: inline-block;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.productaddtocart:hover {
+    background: #219150;
+}

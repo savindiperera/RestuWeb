@@ -1,0 +1,850 @@
+<menu>
+  <category name="Hot Beverages">
+    <item>
+      <name>Espresso</name>
+      <price>800 LKR</price>
+      <image>espresso.jpg</image>
+      <ingredients>Ingredients: Finely ground coffee beans, hot water.</ingredients>
+      <addtocart><a href="cart.html">Add to cart</a></addtocart>
+    </item>
+    <item>
+      <name>Americano</name>
+      <price>1250 LKR</price>
+      <image>americano.jpg</image>
+      <ingredients>Ingredients: Espresso, hot water.</ingredients>
+      <addtocart><a href="cart.html">Add to cart</a></addtocart>
+    </item>
+    <item>
+      <name>Cappuccino</name>
+      <price>900 LKR</price>
+      <image>cappuccino.jpg</image>
+      <ingredients>Ingredients: Espresso, steamed milk, milk foam.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Latte</name>
+      <price>1200 LKR</price>
+      <image>Latte.jpg</image>
+      <ingredients>Ingredients:  Espresso, steamed milk, milk foam. </ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mocha</name>
+      <price>900 LKR</price>
+      <image>Mocha.jpg</image>
+      <ingredients>Ingredients:Espresso, chocolate syrup, steamed milk, whipped cream. </ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Hot Chocolate</name>
+      <price>1150 LKR</price>
+      <image>hot_chocolate.jpg</image>
+      <ingredients>Ingredients: Cocoa powder, milk, sugar, whipped cream. </ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Masala Chai</name>
+      <price>400 LKR</price>
+      <image>masala_chai.jpg</image>
+      <ingredients>Black tea, milk, sugar, spices (cardamom, cinnamon, ginger)</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Tea</name>
+      <price>400 LKR</price>
+      <image>tea.jpg</image>
+      <ingredients>Ingredients: Tea leaves, hot water, optional milk and sugar. </ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Coffee</name>
+      <price>350 LKR</price>
+      <image>coffee.jpg</image>
+      <ingredients>Ingredients: Ground coffee beans, hot water, optional milk and sugar.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Cold Beverages">
+    <item>
+      <name>Iced Coffee</name>
+      <price>1100 LKR</price>
+      <image>icedcoffee.jpg</image>
+      <ingredients>Ingredients: Brewed coffee, ice, milk, sugar.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Cold Brew</name>
+      <price>1300 LKR</price>
+      <image>coldbrew.jpg</image>
+      <ingredients>Ingredients: Coarsely ground coffee, cold water, ice.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Iced Latte</name>
+      <price>1000 LKR</price>
+      <image>icedlatte.jpg</image>
+      <ingredients>Ingredients: Espresso, cold milk, ice.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Iced Mocha</name>
+      <price>1100 LKR</price>
+      <image>icedmocha.jpg</image>
+      <ingredients>Ingredients: Espresso, chocolate syrup, cold milk, ice, whipped cream.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Iced Tea</name>
+      <price>900 LKR</price>
+      <image>icedtea.jpg</image>
+      <ingredients>Ingredients: Brewed tea, ice, lemon, sweetener (optional).</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Lemonade</name>
+      <price>500 LKR</price>
+      <image>Lemonade.jpg</image>
+      <ingredients>Ingredients: Fresh lemon juice, water, sugar, ice.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Milkshakes</name>
+      <price>1100 LKR</price>
+      <image>milkshakes.jpg</image>
+      <ingredients>Ingredients:Milk, ice cream, chocolate or vanilla flavor, whipped cream.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+
+  <category name="Fresh Juices">
+    <item>
+      <name>Orange Juice</name>
+      <price>600 LKR</price>
+      <image>orangejuice.png</image>
+      <ingredients>Ingredients: Freshly squeezed oranges.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Apple Juice</name>
+      <price>500 LKR</price>
+      <image>applejuice.jpg</image>
+      <ingredients>Ingredients: Fresh apples, no added sugar.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Pineapple Juice</name>
+      <price>400 LKR</price>
+      <image>pineapplejuice.jpg</image>
+      <ingredients>Ingredients: Fresh pineapple, chilled.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Watermelon Juice</name>
+      <price>400 LKR</price>
+      <image>watermelonjuice.jpg</image>
+      <ingredients>Ingredients: Juicy watermelon, ice.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mango Juice</name>
+      <price>500 LKR</price>
+      <image>mangojuice.jpg</image>
+      <ingredients>Ingredients:Fresh mango pulp, natural sweetness.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Papaya Juice</name>
+      <price>500 LKR</price>
+      <image>papayajuice.jpg</image>
+      <ingredients>Ingredients: Fresh papaya, blended to perfection.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Guava Juice</name>
+      <price>500 LKR</price>
+      <image>guavajuice.jpg</image>
+      <ingredients>Ingredients: Ripe guavas, naturally sweet.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mixed Fruit Juice</name>
+      <price>800 LKR</price>
+      <image>mixedfruitjuice.jpg</image>
+      <ingredients>Ingredients: Blend of seasonal fruits, refreshing and nutritious.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Soups">
+    <item>
+      <name>Tomato Soup</name>
+      <price>800 LKR</price>
+      <image>tomatosoup.jpg</image>
+      <ingredients>Ingredients: Fresh tomatoes, onions, garlic, herbs, and spices</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Sweet Corn Soup</name>
+      <price>900 LKR</price>
+      <image>sweetcornsoup.jpg</image>
+      <ingredients>Ingredients: Sweet corn, carrots, onions, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Hot &amp; Sour Soup</name>
+      <price>900 LKR</price>
+      <image>hotandsoursoup.jpg</image>
+      <ingredients>Ingredients: Mushrooms, tofu, soy sauce, vinegar, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Manchow Soup</name>
+      <price>900 LKR</price>
+      <image>manchowsoup.jpg</image>
+      <ingredients>Ingredients:  Vegetables, soy sauce, vinegar, and chili paste.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Cream of Mushroom Soup</name>
+      <price>1100 LKR</price>
+      <image>creamofmushroomsoup.jpg</image>
+      <ingredients>Ingredients:  Mushrooms, cream, garlic, and herbs..</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Chicken Soup</name>
+      <price>1200 LKR</price>
+      <image>chickensoup.jpg</image>
+      <ingredients>Ingredients:Chicken, vegetables, herbs, and spices..</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mutton Shorba</name>
+      <price>1100 LKR</price>
+      <image>muttonshorba.jpg</image>
+      <ingredients>Ingredients:Mutton, onions, garlic, and a blend of spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+
+  <category name="Burgers">
+    <item>
+      <name>Cheeseburger</name>
+      <price>1500 LKR</price>
+      <image>cheeseburger.jpg</image>
+      <ingredients>Ingredients: Beef patty, cheddar cheese, lettuce, tomato, pickles, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Bacon Burger</name>
+      <price>1200 LKR</price>
+      <image>baconburger.jpg</image>
+      <ingredients>Ingredients: Beef patty, crispy bacon, lettuce, tomato, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Veggie Burger</name>
+      <price>1200 LKR</price>
+      <image>veggieburger.jpg</image>
+      <ingredients>Ingredients:  Veggie patty, lettuce, tomato, and whole-wheat burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>BBQ Burger</name>
+      <price>2200 LKR</price>
+      <image>bbqburger.jpg</image>
+      <ingredients>Ingredients: Beef patty, BBQ sauce, cheddar cheese, lettuce, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Chicken Burger</name>
+      <price>1500 LKR</price>
+      <image>chickenburger.jpg</image>
+      <ingredients>Ingredients:Grilled chicken breast, lettuce, tomato, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Sliders</name>
+      <price>1100 LKR</price>
+      <image>sliders.jpg</image>
+      <ingredients>Ingredients:Mini beef patties, cheddar cheese, pickles, and slider buns..</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Beef Burger</name>
+      <price>1700 LKR</price>
+      <image>beefburger.jpg</image>
+      <ingredients>Ingredients:  Beef patty, lettuce, tomato, cheese, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Pulled Pork Burger</name>
+      <price>1800 LKR</price>
+      <image>porkpulled.jpg</image>
+      <ingredients>Ingredients:  Pulled pork, BBQ sauce, coleslaw, and burger bun.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Pasta Board">
+    <item>
+      <name>Spaghetti Bolognese</name>
+      <price>1300 LKR</price>
+      <image>bolognese.jpg</image>
+      <ingredients>Ingredients: Spaghetti, ground beef, tomato sauce, garlic, onion, herbs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Spaghetti Carbonara</name>
+      <price>1500 LKR</price>
+      <image>carbonara.jpg</image>
+      <ingredients>Ingredients:  Spaghetti, eggs, pancetta, Parmesan cheese, black pepper.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Penne Arrabbiata</name>
+      <price>1200 LKR</price>
+      <image>arrabiata.jpg</image>
+      <ingredients>Ingredients: Penne pasta, garlic, red chili flakes, tomato sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Fettuccine Alfredo</name>
+      <price>1200 LKR</price>
+      <image>alfredo.jpg</image>
+      <ingredients>Ingredients: Fettuccine, butter, heavy cream, Parmesan cheese, garlic.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Lasagna</name>
+      <price>1300 LKR</price>
+      <image>lasagna.jpg</image>
+      <ingredients>Ingredients: Lasagna noodles, ground beef, ricotta cheese, tomato sauce, mozzarella.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Macaron &amp; Cheese</name>
+      <price>1150 LKR</price>
+      <image>macaron.jpg</image>
+      <ingredients>Ingredients: Macaroni, cheddar cheese, milk, butter, breadcrumbs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Spaghetti</name>
+      <price>1450 LKR</price>
+      <image>spaghetti.jpg</image>
+      <ingredients>Ingredients:  Spaghetti, olive oil, garlic, herbs, Parmesan cheese.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Baked Ziti</name>
+      <price>1200 LKR</price>
+      <image>ziti.jpg</image>
+      <ingredients>Ingredients:  Ziti pasta, marinara sauce, mozzarella cheese, Parmesan cheese.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Caponata with Pasta</name>
+      <price>1500 LKR</price>
+      <image>caponata.jpg</image>
+      <ingredients>Ingredients:  Eggplant, tomato sauce, olives, capers, pasta.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Pasta e Fagioli</name>
+      <price>1300 LKR</price>
+      <image>fagioli.jpg</image>
+      <ingredients>Ingredients:  Pasta, beans, tomatoes, garlic, olive oil, herbs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Fried Rice Bar">
+    <item>
+      <name>Vegetable Fried Rice</name>
+      <price>1200 LKR</price>
+      <image>vegrice.jpg</image>
+      <ingredients>Ingredients: Rice, mixed vegetables, soy sauce, garlic, herbs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Chicken Fried Rice</name>
+      <price>1500 LKR</price>
+      <image>chirice.jpg</image>
+      <ingredients>Ingredients:Rice, chicken, soy sauce, vegetables, eggs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Seafood Fried Rice</name>
+      <price>1500 LKR</price>
+      <image>searice.jpg</image>
+      <ingredients>Ingredients: Rice, shrimp, squid, fish, vegetables, soy sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mixed Fried Rice</name>
+      <price>1800 LKR</price>
+      <image>mixedrice.jpg</image>
+      <ingredients>Ingredients: Rice, chicken, vegetables, shrimp, soy sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Celeste Dining Special Fried Rice</name>
+      <price>1800 LKR</price>
+      <image>celestespecialrice.jpg</image>
+      <ingredients>Ingredients: Special blend of vegetables, meats, and spices with rice.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mongolian Rice</name>
+      <price>1500 LKR</price>
+      <image>mongorice.jpg</image>
+      <ingredients>Ingredients: Rice, lamb, soy sauce, scallions, vegetables.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Nasi Goreng</name>
+      <price>1700 LKR</price>
+      <image>nasi.jpg</image>
+      <ingredients>Ingredients:  Rice, chicken, shrimp, egg, soy sauce, chili paste.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Noodles Bar">
+    <item>
+      <name>Vegetable Noodles</name>
+      <price>800 LKR</price>
+      <image>vegnoodle.jpg</image>
+      <ingredients>Ingredients: Mixed vegetables, noodles, soy sauce, spices, and herbs.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Chicken Noodles</name>
+      <price>1000 LKR</price>
+      <image>chinoodle.jpg</image>
+      <ingredients>Ingredients:  Chicken, noodles, vegetables, soy sauce, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mixed Noodles</name>
+      <price>1000 LKR</price>
+      <image>mixnoodle.jpg</image>
+      <ingredients>Ingredients: Chicken, vegetables, noodles, soy sauce, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Seafood Noodles</name>
+      <price>1200 LKR</price>
+      <image>seanoodle.jpg</image>
+      <ingredients>Ingredients:  Seafood, noodles, soy sauce, vegetables, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Ramen</name>
+      <price>1300 LKR</price>
+      <image>ramen.jpg</image>
+      <ingredients>Ingredients:  Ramen noodles, broth, vegetables, egg, soy sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mongolian Noodles</name>
+      <price>1400 LKR</price>
+      <image>mongonoodle.jpg</image>
+      <ingredients>Ingredients:  Beef, vegetables, noodles, Mongolian sauce, and spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Roti Board">
+    <item>
+      <name>Egg Roti</name>
+      <price>500 LKR</price>
+      <image>eggroti.jpg</image>
+      <ingredients>Ingredients: Soft flatbread with a seasoned egg filling.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Plain Roti</name>
+      <price>400 LKR</price>
+      <image>plainroti.jpg</image>
+      <ingredients>Ingredients: Soft, fluffy flatbread served fresh.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Gee Paratha</name>
+      <price>600 LKR</price>
+      <image>gee.jpg</image>
+      <ingredients>Ingredients:Flaky paratha with ghee for a rich, buttery flavor.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Cheese Paratha</name>
+      <price>700 LKR</price>
+      <image>cheeseparatha.jpg</image>
+      <ingredients>Ingredients: Paratha stuffed with melted cheese.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Plain Naan</name>
+      <price>400 LKR</price>
+      <image>plainnaan.jpg</image>
+      <ingredients>Ingredients: Soft, pillowy naan bread baked in a tandoor oven.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Butter Naan</name>
+      <price>500 LKR</price>
+      <image>butternaan.jpg</image>
+      <ingredients>Ingredients:  Soft naan topped with rich, creamy butter.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Cheese Naan</name>
+      <price>600 LKR</price>
+      <image>cheesenaan.jpg</image>
+      <ingredients>Ingredients: Naan stuffed with cheese, baked to perfection.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Garlic Naan with Carrot</name>
+      <price>650 LKR</price>
+      <image>garlicnaan.jpg</image>
+      <ingredients>Ingredients: Garlic naan with a hint of carrot for a sweet flavor.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Ghee Naan</name>
+      <price>550 LKR</price>
+      <image>geenaan.jpg</image>
+      <ingredients>Ingredients: Soft naan with a rich coating of ghee.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+  <category name="Sri Lankan Curry">
+    <item>
+      <name>Chicken Curry</name>
+      <price>1400 LKR</price>
+      <image>chicurry.jpg</image>
+      <ingredients>Ingredients: Tender chicken pieces simmered in a rich, aromatic Sri Lankan curry sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Beef Curry</name>
+      <price>1600 LKR</price>
+      <image>beefcurry.jpg</image>
+      <ingredients>Ingredients:Slow-cooked beef in a spicy, flavorful Sri Lankan curry sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Mutton Curry</name>
+      <price>2300 LKR</price>
+      <image>muttoncurry.jpg</image>
+      <ingredients>Ingredients:Tender mutton in a traditional Sri Lankan curry with aromatic spices.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Prawn Curry</name>
+      <price>2000 LKR</price>
+      <image>prawncurry.jpg</image>
+      <ingredients>Ingredients:  Juicy prawns cooked in a tangy and spicy Sri Lankan curry sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Fish Curry</name>
+      <price>1600 LKR</price>
+      <image>fishcurry.jpg</image>
+      <ingredients>Ingredients: Fresh fish cooked in a fragrant coconut milk-based Sri Lankan curry.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Vegetable Curry</name>
+      <price>1000 LKR</price>
+      <image>vegcurry.jpg</image>
+      <ingredients>Ingredients:. Mixed vegetables in a spicy Sri Lankan curry sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+      <name>Jackfruit Curry</name>
+      <price>1100 LKR</price>
+      <image>jackfruit.jpg</image>
+      <ingredients>Ingredients:  Tender jackfruit cooked in a flavorful Sri Lankan curry sauce.</ingredients>
+      <addtocart>Add to cart</addtocart>
+    </item>
+  </category>
+
+<category name="Indian Curry">
+    <item>
+        <name>Paneer Butter Masala</name>
+        <price>2200 LKR</price>
+        <image>paneerbuttermasala.jpg</image>
+        <ingredients>Paneer, tomato puree, butter, cream, cashews, garam masala, ginger, garlic, spices.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Dal Tadka</name>
+        <price>1000 LKR</price>
+        <image>daltadka.jpg</image>
+        <ingredients>Yellow lentils, onions, tomatoes, garlic, cumin, mustard seeds, ghee, curry leaves.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Kadai Paneer</name>
+        <price>1600 LKR</price>
+        <image>kadaipaneer.jpg</image>
+        <ingredients>Paneer, capsicum, tomatoes, onions, ginger, garlic, kadai masala, coriander.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Palak Paneer</name>
+        <price>1400 LKR</price>
+        <image>palakpaneer.jpg</image>
+        <ingredients>Paneer, spinach, garlic, green chilies, onions, tomatoes, cream, cumin.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Mushroom Masala</name>
+        <price>1200 LKR</price>
+        <image>mushroommasala.jpg</image>
+        <ingredients>Mushrooms, onions, tomatoes, cashew paste, ginger, garlic, garam masala, cream.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Chicken Tikka Masala</name>
+        <price>1800 LKR</price>
+        <image>chickentikkamasala.jpg</image>
+        <ingredients>Chicken, yogurt, tomato puree, cream, garam masala, garlic, ginger, spices.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Kadai Chicken</name>
+        <price>1600 LKR</price>
+        <image>kadaichicken.jpg</image>
+        <ingredients>Chicken, onions, capsicum, tomatoes, kadai masala, ginger, garlic, spices.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Butter Chicken</name>
+        <price>2200 LKR</price>
+        <image>butterchicken.jpg</image>
+        <ingredients>Chicken, butter, tomato puree, cream, cashew paste, garlic, ginger, garam masala.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Chicken Kurma</name>
+        <price>1900 LKR</price>
+        <image>chickenkurma.jpg</image>
+        <ingredients>Chicken, coconut milk, yogurt, cashews, poppy seeds, garam masala, ginger, garlic.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Mutton Kadai</name>
+        <price>2400 LKR</price>
+        <image>muttonkadai.jpg</image>
+        <ingredients>Mutton, onions, tomatoes, kadai masala, ginger, garlic, capsicum, whole spices.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+</category>
+
+  <category name="Pizza Corner">
+    <item>
+        <name>Margherita</name>
+        <price>1800 LKR</price>
+        <image>margherita.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, fresh basil, olive oil.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Pepperoni</name>
+        <price>2000 LKR</price>
+        <image>pepperoni.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, pepperoni slices, oregano.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>BBQ Chicken</name>
+        <price>2200 LKR</price>
+        <image>bbqchicken.jpg</image>
+        <ingredients>BBQ sauce, grilled chicken, mozzarella cheese, red onions, cilantro.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Meat Lover's</name>
+        <price>2500 LKR</price>
+        <image>meatlovers.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, pepperoni, sausage, bacon, ham, ground beef.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Four Cheese</name>
+        <price>2800 LKR</price>
+        <image>fourcheese.jpg</image>
+        <ingredients>Mozzarella cheese, parmesan cheese, gorgonzola cheese, cheddar cheese, olive oil.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Hawaiian</name>
+        <price>2800 LKR</price>
+        <image>hawaiian.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, ham, pineapple chunks.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Veggie Delight</name>
+        <price>2800 LKR</price>
+        <image>veggiedelight.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, bell peppers, onions, mushrooms, black olives, tomatoes.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Seafood Supreme</name>
+        <price>3800 LKR</price>
+        <image>seafoodsupreme.jpg</image>
+        <ingredients>Tomato sauce, mozzarella cheese, shrimp, squid, mussels, garlic, oregano.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+</category>
+
+
+  <category name="Chinese Corner">
+    <item>
+        <name>Sweet and Sour Chicken</name>
+        <price>1500 LKR</price>
+        <image>sweetandsour.jpg</image>
+        <ingredients>Chicken, bell peppers, pineapple, vinegar, soy sauce, ketchup, sugar.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Kung Pao Chicken</name>
+        <price>1600 LKR</price>
+        <image>kungpao.jpg</image>
+        <ingredients>Chicken, peanuts, chili peppers, garlic, ginger, soy sauce, vinegar.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Chili Chicken</name>
+        <price>1400 LKR</price>
+        <image>chilli.jpg</image>
+        <ingredients>Chicken, soy sauce, garlic, green chilies, onions, bell peppers, vinegar.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Spring Rolls</name>
+        <price>1200 LKR</price>
+        <image>spring.jpg</image>
+        <ingredients>Cabbage, carrots, mushrooms, glass noodles, soy sauce, spring roll wrappers.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Chow Mein</name>
+        <price>1700 LKR</price>
+        <image>chow.jpg</image>
+        <ingredients>Noodles, chicken, cabbage, carrots, soy sauce, garlic, sesame oil.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Hot and Sour Soup</name>
+        <price>1600 LKR</price>
+        <image>hotandsour.jpg</image>
+        <ingredients>Mushrooms, tofu, bamboo shoots, vinegar, soy sauce, eggs, chili paste.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Dim Sum</name>
+        <price>2000 LKR</price>
+        <image>dimsum.jpg</image>
+        <ingredients>Flour dough, shrimp, pork, vegetables, soy sauce, ginger, garlic.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Manchurian</name>
+        <price>2200 LKR</price>
+        <image>manchurian.jpg</image>
+        <ingredients>Chicken or cauliflower, soy sauce, garlic, ginger, spring onions, chili sauce.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Mapo Tofu</name>
+        <price>1900 LKR</price>
+        <image>mapotofu.jpg</image>
+        <ingredients>Tofu, minced pork, Sichuan peppercorns, chili bean paste, garlic, soy sauce.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+</category>
+
+<category name="Desserts">
+    <item>
+        <name>Watalappan</name>
+        <price>800 LKR</price>
+        <image>watalappan.jpg</image>
+        <ingredients>Coconut milk, jaggery, eggs, cardamom, cashews, nutmeg.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Chocolate Cake</name>
+        <price>1000 LKR</price>
+        <image>chocolatecake.jpg</image>
+        <ingredients>Flour, cocoa powder, eggs, butter, sugar, baking powder, milk.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Lava Cake</name>
+        <price>1200 LKR</price>
+        <image>lavacake.jpg</image>
+        <ingredients>Dark chocolate, eggs, sugar, butter, flour, vanilla extract.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Cheesecake</name>
+        <price>1200 LKR</price>
+        <image>cheesecake.jpg</image>
+        <ingredients>Cream cheese, sugar, eggs, butter, biscuit crust, vanilla extract.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Tiramisu</name>
+        <price>1100 LKR</price>
+        <image>tiramisu.jpg</image>
+        <ingredients>Mascarpone cheese, coffee, ladyfingers, cocoa powder, sugar, eggs.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Ice Cream</name>
+        <price>500 LKR</price>
+        <image>icecream.jpg</image>
+        <ingredients>Milk, cream, sugar, vanilla extract (flavors vary).</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Fruit Salad</name>
+        <price>700 LKR</price>
+        <image>fruitsalad.jpg</image>
+        <ingredients>Seasonal fruits, honey, lemon juice, mint.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Apple Pie</name>
+        <price>850 LKR</price>
+        <image>applepie.jpg</image>
+        <ingredients>Apples, flour, butter, sugar, cinnamon, eggs.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Brownies</name>
+        <price>850 LKR</price>
+        <image>brownies.jpg</image>
+        <ingredients>Dark chocolate, butter, sugar, eggs, flour, cocoa powder.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+    <item>
+        <name>Crème Brûlée</name>
+        <price>1200 LKR</price>
+        <image>cremebrulee.jpg</image>
+        <ingredients>Cream, sugar, egg yolks, vanilla bean, caramelized sugar topping.</ingredients>
+        <addtocart>Add to cart</addtocart>
+    </item>
+</category>

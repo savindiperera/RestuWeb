@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="menu.css">
+    
+</head>
+<body>
+    <header>
+        <a href="main.html"><div class="logo"><img src="restaurantlogo.jpg" alt="Restaurant Logo"></div></a>
+        <h1>Celeste Dining</h1>
+
+      <a href="reservation.html" class="reservation-btn">Reservations</a>
+
+      <div class="search-container">
+        <!-- Cart icon -->
+        <a href="cart.html"><img src="cart.png" alt="Cart Icon" width="28" height="28" class="cart-icon" id="cart-icon"></a>
+        <!-- Search icon -->
+        <img src="search-icon.png" alt="Search Icon" width="20" height="20" class="search-icon" id="search-icon">
+        <!-- Search bar (hidden initially) -->
+        <input type="text" class="search-bar" id="search-bar" placeholder="Search..." aria-label="Search" style="display: none;">
+
+    </div>
+    </header>
+    <nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+            <img src="facebook.png" alt="Facebook Logo">
+            </a>
+            <a href="https://www.instagram.com/yourprofile" target="_blank">
+            <img src="instagram.png" alt="Instagram Logo">   
+            </a>
+            <a href="tel:+94773005555">
+            <img src="phone.png" alt="Phone Icon">
+            </a>
+        </div>
+    </nav>
+    <nav style="font-family: Arial, Helvetica, sans-serif;">
+        <ul>
+           <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="breadcrumb">
+        <a href="main.html">Home</a> &gt;
+        <a href="menu.html">Menu</a>
+      </div>
+      
+      
+
+    <h1>Restaurant Menu</h1>
+    
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="hot-beverages">Hot Beverages</option>
+        <option value="cold-beverages">Cold Beverages</option>
+        <option value="fresh-juices">Fresh Juices</option>
+        <option value="soups">Soups</option>
+        <option value="burgers">Burgers</option>
+        <option value="pasta-board">Pasta-board</option>
+        <option value="friedrice-bar">Friedrice-bar</option>
+        <option value="noodles-bar">Noodles-bar</option>
+        <option value="roti-board">Roti-board</option>
+        <option value="srilankan-curry">Srilankan-curry</option>
+        <option value="indian-curry">Indian-curry</option>
+        <option value="pizza-corner">Pizza-corner</option>
+        <option value="chinese-corner">Chinese-corner</option>
+        <option value="desserts">Desserts</option>
+    </select>
+    
+    <section id="hot-beverages">
+        <h2>Hot Beverages</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="cold-beverages">
+        <h2>Cold Beverages</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="fresh-juices">
+        <h2>Fresh Juices</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="soups">
+        <h2>Soups</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="burgers">
+        <h2>Burgers</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="pasta-board">
+        <h2>Pasta Board</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="friedrice-bar">
+        <h2>Fried Rice Bar</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="noodles-bar">
+        <h2>Noodles Bar</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="roti-board">
+        <h2>Roti Board</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="srilankan-curry">
+        <h2>Sri Lankan Curry</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="indian-curry">
+        <h2>Indian Curry</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="pizza-corner">
+        <h2>Pizza Corner</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="chinese-corner">
+        <h2>Chinese Corner</h2>
+        <div class="product-grid"></div>
+    </section>
+    <section id="desserts">
+        <h2>Desserts</h2>
+        <div class="product-grid"></div>
+    </section>
+
+    <footer class="footer">
+        <p>Good Food | Good Place</p>
+        <p>&copy; 2025 Caleste Dining | Design by Savindi Perera | Hotline: 0312272420</p>
+    </footer>
+
+    
+    <script src="menu.js"></script>
+    <script>
+        // Get all navigation links
+    const navLinks = document.querySelectorAll('nav ul li a');
+    
+    // Loop through the links and check if the current page's URL matches the link's href
+    navLinks.forEach(link => {
+        if (link.href === window.location.href) {
+            link.classList.add('active'); // Add the 'active' class to the current page link
+        }
+    });
+    </script>
+    
+</body>
+</html>

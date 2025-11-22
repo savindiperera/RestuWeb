@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="menu.css">
+    <style>
+
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0px;
+            background-color: rgb(2, 29, 2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #000701;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: rgb(248, 245, 245);
+            font-style: italic;
+            padding: 5px 10px;
+        }
+
+        nav ul li a:hover {
+            color: rgb(0, 10, 4); /* Change text color on hover */
+            background-color: rgb(84, 141, 101); /* Change background color on hover */
+            border-radius: 5px; /* Optionally add rounded corners */
+            text-decoration: underline; /* Optionally underline the text */
+        }
+
+        nav ul li a.active {
+            color: rgb(255, 255, 255); /* White text color */
+            background-color: rgb(51, 100, 71); /* Dark green background */
+            border-radius: 5px;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(21, 78, 33);
+            border: 1px solid #0c0c0c;
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            width: 30%;
+            float: left;
+            text-align: right;
+            padding-right: 10px;
+            font-weight: bold;
+            color: rgb(142, 185, 142);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea,
+        .form-group range {
+            width: 60%;
+            padding: 8px;
+            margin: 4px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-buttons input {
+            background-color: #000f01;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            margin: 5px;   
+        }
+
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: white;  /* Change color to white */
+        }
+
+        .breadcrumb {
+    margin: 0px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.breadcrumb a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><img src="restaurantlogo.jpg" alt="Restaurant Logo"></div>
+        <h1>Celeste Dining</h1>
+
+      <a href="reservation.html" class="reservation-btn">Reservations</a>
+
+      <div class="search-container">
+        <!-- Cart icon -->
+        <a href="cart.html"><img src="cart.png" alt="Cart Icon" width="28" height="28" class="cart-icon" id="cart-icon"></a>
+        <!-- Search icon -->
+        <img src="search-icon.png" alt="Search Icon" width="20" height="20" class="search-icon" id="search-icon">
+        <!-- Search bar (hidden initially) -->
+        <input type="text" class="search-bar" id="search-bar" placeholder="Search..." aria-label="Search" style="display: none;">
+
+    </div>
+    </header>
+    <nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+            <img src="facebook.png" alt="Facebook Logo">
+            </a>
+            <a href="https://www.instagram.com/yourprofile" target="_blank">
+            <img src="instagram.png" alt="Instagram Logo">   
+            </a>
+            <a href="tel:+94773005555">
+            <img src="phone.png" alt="Phone Icon">
+            </a>
+        </div>
+    </nav>
+    <nav style="font-family: Arial, Helvetica, sans-serif;">
+        <ul>
+           <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="main.html">Home</a> &gt;
+        <a href="menu.html">Menu</a> &gt;
+        <a href="cart.html">Cart</a> &gt;
+        <a href="checkout.html">Checkout</a>
+      </div>
+      
+
+
+    <h1>Checkout Info</h1>
+<form id="orderForm">
+    <!-- Personal Information Section -->
+    <fieldset>
+        <legend>Personal Information</legend>
+        
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" placeholder="Enter your address"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+        </div>
+    </fieldset>
+
+    <!-- Payment Section -->
+    <fieldset>
+        <legend>Payment Info</legend>
+
+        <div class="form-group">
+            <label for="Payment">Payment method:</label>
+            <select id="Payment" name="Payment">
+                <option value="pay online">Pay online</option>
+                <option value="pay on delivery">Pay on delivery</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="Card">Card Type:</label>
+            <select id="Card" name="Card">
+                <option value="Credit">Credit</option>
+                <option value="Debit">Debit</option>
+                <option value="Cash">Cash</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="cardNumber">Card Number:</label>
+            <input type="text" id="cardNumber" name="cardNumber" placeholder="Enter your card number">
+        </div>
+
+        <div class="form-group">
+            <label for="CardName">Name on the Card:</label>
+            <input type="text" id="CardName" name="CardName" placeholder="Enter your name on the card">
+        </div>
+    </fieldset>
+
+    <!-- Submit and Reset Buttons -->
+    <div class="form-buttons">
+        <button type="submit">Submit</button>
+        <input type="reset" value="Clear">
+    </div>
+</form>
+
+<div id="orderConfirmation" style="display: none; text-align: center; color: #fff;">
+    <h2>Thank you for your order!</h2>
+    <p>Your order has been placed successfully.</p>
+</div>
+
+<script src="restuform.js" defer></script>
+</body>
+</html>

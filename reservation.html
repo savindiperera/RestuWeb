@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="menu.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0px;
+            background-color: rgb(2, 29, 2);
+        }
+        
+       
+
+        h1 {
+            text-align: center;
+            color: #fdfcfc;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(21, 78, 33);
+            border: 1px solid #0c0c0c;
+            border-radius: 8px;
+        }
+
+        /* Float layout for form fields */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            width: 30%;
+            float: left;
+            text-align: right;
+            padding-right: 10px;
+            font-weight: bold;
+            color: rgb(142, 185, 142);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea,
+        .form-group range {
+            width: 60%;
+            padding: 8px;
+            margin: 4px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-group input[type="radio"],
+        .form-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        /* Clear the float */
+        .form-group:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Fieldset styling */
+        fieldset {
+            border: 2px solid #65aa8a;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #b5e2d3;
+        }
+
+        /* Button styling */
+        .form-buttons {
+            text-align: center;
+        }
+
+        .form-buttons input {
+            background-color: #4CAF50;
+            color: rgb(112, 247, 124);
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            margin: 5px;
+        }
+
+        .form-buttons input[type="reset"] {
+            background-color: #000a05;
+        }
+
+        .form-buttons input[type="button"] {
+            background-color: #000f01;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .form-group label {
+                width: 100%;
+                text-align: left;
+            }
+
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                width: 100%;
+            }
+
+            .form-buttons input {
+                width: 100%;
+                padding: 12px 20px;
+                margin: 5px 0;
+            }
+        }
+
+        /* Confirmation message */
+        #confirmation {
+            display: none;
+            text-align: center;
+            color: white;
+            font-size: 1.5em;
+            background-color: rgb(21, 78, 33);
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo"><img src="restaurantlogo.jpg" alt="Restaurant Logo"></div>
+        <h1>Celeste Dining</h1>
+
+      <a href="reservation.html" class="reservation-btn">Reservations</a>
+
+      <div class="search-container">
+        <!-- Cart icon -->
+        <a href="cart.html"><img src="cart.png" alt="Cart Icon" width="28" height="28" class="cart-icon" id="cart-icon"></a>
+        <!-- Search icon -->
+        <img src="search-icon.png" alt="Search Icon" width="20" height="20" class="search-icon" id="search-icon">
+        <!-- Search bar (hidden initially) -->
+        <input type="text" class="search-bar" id="search-bar" placeholder="Search..." aria-label="Search" style="display: none;">
+
+    </div>
+    </header>
+    <nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+            <img src="facebook.png" alt="Facebook Logo">
+            </a>
+            <a href="https://www.instagram.com/yourprofile" target="_blank">
+            <img src="instagram.png" alt="Instagram Logo">   
+            </a>
+            <a href="tel:+94773005555">
+            <img src="phone.png" alt="Phone Icon">
+            </a>
+        </div>
+    </nav>
+    <nav style="font-family: Arial, Helvetica, sans-serif;">
+        <ul>
+           <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1>Reservations</h1>
+
+    <div class="form-container">
+        <form id="reservationForm">
+            <!-- Personal Information Section -->
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" >
+                </div>
+                
+                <div class="form-group">
+                    <label for="Date">Date :</label>
+                    <input type="date" id="Date" name="Date" >
+                </div>
+
+                <div class="form-group">
+                    <label for="Time">Time :</label>
+                    <input type="time" id="Time" name="Time" >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="number" id="phone" name="phone" placeholder="Enter your phone number" >
+                </div>
+            </fieldset>
+
+            <!-- Additional Information Section -->
+            <fieldset>
+                <legend>Additional Information</legend>
+                
+                <div class="form-group">
+                    <label for="comments">Any additional comments?</label>
+                    <textarea id="comments" name="comments" rows="4" placeholder="Enter your comments here"></textarea>
+                </div>
+            </fieldset>
+
+            <!-- Confirm button -->
+            <div class="form-buttons">
+                <input type="button" value="Confirm" onclick="submitReservation()">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+
+        <!-- Confirmation Message -->
+        <div id="confirmation">
+            <h2>Thank you for your reservation!</h2>
+            <p>Your reservation has been confirmed successfully.</p>
+        </div>
+    </div>
+
+    <script>
+        function submitReservation() {
+            // Collect form data
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const date = document.getElementById('Date').value;
+            const time = document.getElementById('Time').value;
+            const phone = document.getElementById('phone').value;
+            const comments = document.getElementById('comments').value;
+
+            // Basic validation to check if required fields are filled
+            if (!name || !email || !date || !time || !phone) {
+                alert("Please fill in all required fields.");
+                return;
+            }
+
+            // Hide the form
+            document.getElementById('reservationForm').style.display = 'none';
+
+            // Show the confirmation message
+            document.getElementById('confirmation').style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>

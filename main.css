@@ -1,0 +1,241 @@
+body {
+    font-family: lucida calligraphy;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(15, 43, 11);
+}
+
+h1{
+    font-weight: bold;
+    color: #000; 
+    background-color: #75c991;
+    text-shadow:2px 2px 2px #000804;
+    text-decoration: double;
+}
+
+header{
+    background-image: url("bgr.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+header {
+    
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    max-width: 100px;
+    max-height: 100px;
+}
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.social-icons {
+    margin-top: 10px;
+}
+.social-icons img {
+    
+    width: 24px;
+    margin: 0 5px;
+}
+.reservation-btn {
+    position: absolute;
+    right: 10px;
+    top: 70px;
+    background: rgb(1, 19, 10);
+    color: hsl(0, 0%, 100%);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+nav {
+    background: rgb(26, 61, 37);
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-style: italic;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: rgb(0, 10, 4); /* Change text color on hover */
+    background-color: rgb(84, 141, 101); /* Change background color on hover */
+    border-radius: 5px; /* Optionally add rounded corners */
+    text-decoration: underline; /* Optionally underline the text */
+}
+
+nav ul li a.active {
+    color: rgb(255, 255, 255); 
+    background-color: rgb(51, 100, 71); 
+    border-radius: 5px;
+}
+
+.search-container {
+    position: absolute;
+    color: white;
+    right: 10px;
+    top: 10px;
+    display: flex;
+    align-items: center;
+   }
+
+.search-icon {
+    cursor: pointer;
+    color: white;
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.search-bar {
+    display: none;
+    padding: 5px;
+    font-size: 14px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Slider container */
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Slides wrapper */
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Slide images */
+.slide {
+    width: 100%;
+    height: auto;
+}
+
+/* Navigation dots */
+.dots {
+    text-align: center;
+    padding-top: 10px;
+}
+.dot {
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #0c4e27;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Active dot */
+.active {
+    background-color: #717171;
+}
+
+.hero {
+    text-align: center;
+    background-color: rgb(144, 197, 147);
+    width:100%;
+}
+
+.specialties {
+    background-image: url("bgr.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-color: 9AE59A;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(0, 0, 0); 
+    background-color: #d0e6ce;
+    text-shadow:2px 2px 2px #A1E490;
+    text-decoration: double;
+    padding: 20px;
+}
+.specialties .menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.menu-item {
+    
+    padding: 10px;  
+    text-align: center;
+    /* width: 120px; */
+}
+.menu-item img {
+    width: 140px;
+    height: 220px;
+    gap: 2px;
+    display: flex;
+    margin: 1px;
+    object-fit: cover;
+    justify-content: center;
+}
+.aside {
+    display: flex;
+    flex-direction: row; 
+     gap: 20px;
+}
+
+.aside img {
+    width: 570px; 
+    height: auto;
+    margin-left: 10px;
+    margin-right: 10px; 
+    object-fit: cover;
+} 
+
+.booking{
+    position: absolute;
+    width: 70%;
+    left: 15%;
+}
+
+.text-content {
+ display: flex;
+ flex-direction: row;
+ gap:auto;
+ padding: 20px;
+ text-align: justify;
+ flex-grow: 1;  
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(146, 212, 155);
+    color: rgb(1, 17, 8);
+}

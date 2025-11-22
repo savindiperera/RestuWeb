@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="main.css">
+    
+</head>
+<body>
+
+    <header>
+        <div class="logo"><img src="restaurantlogo.jpg" alt="Restaurant Logo"></div>
+        <h1>Celeste Dining</h1>
+
+        <a href="reservation.html" class="reservation-btn">Reservations</a>
+
+        <div class="search-container">
+            <!-- Cart icon -->
+            <a href="cart.html">
+                <img src="cart.png" alt="Cart Icon" width="28" height="28" class="cart-icon">
+            </a>
+            
+            <!-- Search icon -->
+            <img src="search-icon.png" alt="Search Icon" width="20" height="20" class="search-icon" id="search-icon">
+            <!-- Search bar (hidden initially) -->
+            <input type="text" class="search-bar" id="search-bar" placeholder="Search..." aria-label="Search" style="display: none;">
+
+        </div>
+    </header>
+
+    <nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+                <img src="facebook.png" alt="Facebook Logo">
+            </a>
+            <a href="https://www.instagram.com/yourprofile" target="_blank">
+                <img src="instagram.png" alt="Instagram Logo">   
+            </a>
+            <a href="tel:+94773005555">
+                <img src="phone.png" alt="Phone Icon">
+            </a>
+        </div>
+    </nav>
+
+    <nav style="font-family: Arial, Helvetica, sans-serif;">
+        <ul>
+            <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="main.html">Home</a> &gt;
+        <a href="menu.html">Menu</a> &gt;
+        <a href="cart.html">Cart</a>
+      </div>
+      
+    <h1 id="h1">🛒 Shopping Cart</h1>
+    <div id="cart-items-container">
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+        </table>
+    </div>
+
+    <div id="checkout-box">
+        <p id="total-price">Total: LKR 0.00</p>
+        <button id="checkout-btn">Checkout</button>
+    </div>
+    <script src="cart.js"></script>
+</body>
+</html>

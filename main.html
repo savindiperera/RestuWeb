@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celeste Dining</title>
+    <link rel="icon" href="restaurantlogo.jpg" type="image/x-icon">
+    
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+   
+    <header>
+        <a href="main.html"><div class="logo"><img src="restaurantlogo.jpg" alt="Restaurant Logo"></div></a>
+        <h1>Celeste Dining</h1>
+
+      <a href="reservation.html" class="reservation-btn">Reservations</a>
+
+      <div class="search-container">
+        <!-- Cart icon -->
+        <a href="cart.html"><img src="cart.png" alt="Cart Icon" width="28" height="28" class="cart-icon" id="cart-icon"></a>
+        <!-- Search icon -->
+        <img src="search-icon.png" alt="Search Icon" width="20" height="20" class="search-icon" id="search-icon">
+        <!-- Search bar (hidden initially) -->
+        <input type="text" class="search-bar" id="search-bar" placeholder="Search..." aria-label="Search" style="display: none;">
+
+    </div>
+    </header>
+    <nav>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/yourpage" target="_blank">
+            <img src="facebook.png" alt="Facebook Logo">
+            </a>
+            <a href="https://www.instagram.com/yourprofile" target="_blank">
+            <img src="instagram.png" alt="Instagram Logo">   
+            </a>
+            <a href="tel:+94773005555">
+            <img src="phone.png" alt="Phone Icon">
+            </a>
+        </div>
+    </nav>
+    <nav style="font-family: Arial, Helvetica, sans-serif;">
+        <ul>
+           <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+<!-- Slider Container -->
+<div class="slider-container">
+    <div class="slider-wrapper">
+        <!-- Slides -->
+        <img src="slide1.jpg" alt="Slide 1" class="slide">
+        <img src="slide2.jpg" alt="Slide 2" class="slide">
+        <img src="slide3.jpg" alt="Slide 3" class="slide">
+        <img src="slide4.jpg" alt="Slide 4" class="slide">
+        <img src="slide5.jpg" alt="Slide 5" class="slide">
+    </div>
+</div>
+
+<!-- Navigation Dots -->
+<div class="dots">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+</div>
+
+    <section class="hero">
+        <h2>Welcome To Celeste Dining</h2>
+        <p>Experience The Fresh Take On Luxury Dining.</p>
+        <p>
+            Celeste Dining is delighted to welcome you to the premier luxury dining experience in Negombo. Our menus are packed full of delicious options no matter what your mood.
+
+Celeste Dining Multi Cuisine has reopened after extensive renovations and design updates. Perched in the center of the city, our restaurant enjoys a modern look while remaining true to its roots.</p>
+
+<p>Celeste Dining now features an expanded space, cozy seating and pleasant interior designs and a mouthwatering menu with extra flavours. The enchanting atmosphere of the restaurant will distract you from the bustle of the city. We would like to bring to your attention a wonderful, cozy, family restaurant. The bright and contemporary design is refreshing and will complement the dining experience.</p>
+<p>
+We invite our guests to experience the pleasant atmosphere while enjoying our delicious cuisine. As a multi-cuisine restaurant, we offer Sri Lankan, Indian, Chinese and a range of Western cuisines in our appetizing menu that features the signature dishes.
+</p>
+<p>Come on in!</p>
+<p>Join us for an exceptional fine dining experience </p>
+    </section>
+    <section class="specialties" style="font-family: cursive;">
+        <h2>Our Speciality</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                Sri Lankan <br>Cuisine
+                <img src="srilankan.png" alt="Sri Lankan Cuisine">
+            </div>
+            <div class="menu-item">
+                Chinese <br>Cuisine
+                <img src="chinese.png" alt="Chinese Cuisine">
+            </div>
+            <div class="menu-item">
+                Italian <br> Cuisine
+                <img src="italian.png" alt="Italian Cuisine">
+            </div>
+            <div class="menu-item">
+                Indian <br> Cuisine
+                <img src="indian.png" alt="Indian Cuisine">
+            </div>
+            <div class="menu-item">
+                Western <br>Cuisine
+                <img src="western.jpg" alt="Western Cuisine">
+            </div>
+        </div>
+    </section>
+
+    <section>
+    
+        <div class="text-content">
+            <div>
+                <h2 style="color: white;">Book Your Event!</h2>
+                <h3 style="color: white;">Our Restaurant can cater for parties and functions for all special occasions.</h3>
+                <ul style="color: white;">
+                    <li>Birthdays</li>
+                    <li>Anniversaries</li>
+                    <li>Surprise Parties</li>
+                    <li>Special Occasions</li>
+                    <li>Retirement Parties</li>
+                </ul>
+                <p style="color: white;">We can cater for up to 35 Guests at one sitting (Special pre-ordered Menu Choices are preferred).</p>
+                <p style="color: white;">Please call us to assist in making your event special.Confirm your booking at least 6 hours in advance.</p>
+                <p style="color: white;">Let us create a memorable experience just for you!</p>
+                <p style="color: white;">📞 +94 77 300 5555</p>
+            </div>
+            <div class="aside">
+                    <img src="aside.jpg" alt="Image description" class="right-image">
+            </div>
+        </div>
+    </section>
+
+	
+    <footer class="footer">
+        <p>Good Food | Good Place</p>
+        <p>&copy; 2025 Caleste Dining | Design by Savindi Perera | Hotline: 0312272420</p>
+    </footer>
+   
+    <script>
+        document.getElementById("search-icon").addEventListener("click", function () {
+            let searchBar = document.getElementById("search-bar");
+            if (searchBar.style.display === "none" || searchBar.style.display === "") {
+                searchBar.style.display = "block";
+                searchBar.focus(); 
+            } else {
+                searchBar.style.display = "none";
+            }
+        });
+    
+        document.getElementById("search-bar").addEventListener("keypress", function (event) {
+            if (event.key === "Enter") { 
+                let query = this.value.toLowerCase().trim(); 
+    
+                if (query === "gallery") {
+                    window.location.href = "gallery.html";
+                } else if (query === "about us") {
+                    window.location.href = "about.html";
+                } else if (query === "menu") {
+                    window.location.href = "menu.html";
+                } else if (query === "contact") {
+                    window.location.href = "contact.html";
+                } else {
+                    alert("Page not found! Try searching: Gallery, About Us, Menu, or Contact.");
+                }
+            }
+        });
+    </script>
+    <script>
+        let slideIndex = 0;
+        showSlides();
+        
+        function showSlides() {
+            let slides = document.getElementsByClassName("slide");
+            let dots = document.getElementsByClassName("dot");
+        
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  
+            }
+        
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+        
+            for (let i = 0; i < dots.length; i++) {
+                dots[i].classList.remove("active");
+            }
+        
+            slides[slideIndex - 1].style.display = "block";  
+            dots[slideIndex - 1].classList.add("active");
+        
+            setTimeout(showSlides, 3000); // Change slide every 3 seconds
+        }
+        
+        // Optional: Allow manual dot navigation
+        function currentSlide(n) {
+            slideIndex = n - 1;
+            showSlides();
+        }
+        </script>
+        
+        <script>
+            // Get all navigation links
+        const navLinks = document.querySelectorAll('nav ul li a');
+        
+        // Loop through the links and check if the current page's URL matches the link's href
+        navLinks.forEach(link => {
+            if (link.href === window.location.href) {
+                link.classList.add('active'); // Add the 'active' class to the current page link
+            }
+        });
+        </script>
+
+</body>
+</html>
